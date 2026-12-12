@@ -14,5 +14,7 @@
   "devDependencies": {
     "p2p-dht": "*",
     "hypercore-crypto": "3.7.0"
-  }
+  },
+  "status": "unknown",
+  "pending": []
 }
